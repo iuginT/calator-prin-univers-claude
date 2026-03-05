@@ -1,0 +1,28 @@
+{
+  "name": "Neurografica - Transformă-ți Viața prin Artă",
+  "short_name": "Neurografica",
+  "description": "Descoperă puterea neurograficii. Metoda inovatoare care combină arta cu psihologia pentru dezvoltare personală.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/cliste-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/cliste-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "lifestyle", "productivity"],
+  "lang": "ro-RO",
+  "dir": "ltr"
+}
+
